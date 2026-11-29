@@ -1,0 +1,17 @@
+# Legend2GIS v2.0.0 - Python 3.9 or newer (64-bit). Installed by 1_SETUP.bat into .venv
+pymupdf>=1.24
+numpy>=1.24
+pandas>=1.5
+shapely>=2.0
+geopandas>=0.14
+pyogrio>=0.7
+pyproj>=3.4
+scipy>=1.10
+pillow>=9.0
+openpyxl>=3.1
+opencv-python-headless>=4.8
+# offline OCR (no admin rights, no internet at run time) - for unreadable fonts, outlined text and scans
+rapidocr-onnxruntime
+# Legend2GIS Studio (website): Flask + a production web server for Windows / Linux
+flask>=3.0
+waitress>=3.0
