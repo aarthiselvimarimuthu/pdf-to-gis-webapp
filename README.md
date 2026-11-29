@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🗺️ Legend2GIS
+# 🗺️ PDF_to_GIS
 
 **Turn any PDF map into clean, legend-driven GIS layers — with checked topology and smooth curves.**
 
